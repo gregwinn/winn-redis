@@ -1,0 +1,11 @@
+{
+  "name": "redis",
+  "version": "0.1.0",
+  "description": "Redis client for Winn",
+  "module": "Redis",
+  "erlang_module": "winn_redis",
+  "authors": ["Greg Winn"],
+  "deps": {
+    "eredis": "1.7.0"
+  }
+}

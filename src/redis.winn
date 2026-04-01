@@ -1,0 +1,36 @@
+module Redis
+  def configure(config)
+    Config.put(:redis, :url, Map.get(:url, config))
+    Config.put(:redis, :host, Map.get(:host, config, "localhost"))
+    Config.put(:redis, :port, Map.get(:port, config, 6379))
+    :ok
+  end
+
+  def set(key, value)
+    :ok
+  end
+
+  def set(key, value, opts)
+    :ok
+  end
+
+  def get(key)
+    {:ok, nil}
+  end
+
+  def delete(key)
+    :ok
+  end
+
+  def exists?(key)
+    false
+  end
+
+  def incr(key)
+    {:ok, 1}
+  end
+
+  def incrby(key, amount)
+    {:ok, amount}
+  end
+end
